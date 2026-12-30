@@ -3,7 +3,7 @@ void nhap(int a[],int n){
 	int i=0;
 	while(i<=9){
 		printf("\nNhap cac phan tu mang la:");
-		scanf("%d",&a[]);
+		scanf("%d",&a[i]);
 		i++;
 		
 	}
