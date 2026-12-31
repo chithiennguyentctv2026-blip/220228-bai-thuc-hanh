@@ -1,6 +1,6 @@
 #include <stdio.h>
 #define MAX 3
-float tinhTBCSoLe(int a[][MAX], int m, int n)
+ tinhTBCSoLe(int a[][MAX], int m, int n)float
 {
     int i = 0;
     int tong = 0;
